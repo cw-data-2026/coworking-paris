@@ -8,7 +8,7 @@ from streamlit_folium import st_folium
 
 st.title("Les espaces de coworking à Paris")
 
-df = pd.read_excel("coworking_geo.xlsx")
+df = pd.read_csv("coworking_geo.csv", sep=";", encoding="utf-8-sig")
 st.write(str(len(df)) + " coworkings dans le fichier")
 
 # La carte est centrée sur Paris
