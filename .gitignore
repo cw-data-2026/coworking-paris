@@ -1,0 +1,13 @@
+# Environnements virtuels : chacun recrée le sien avec requirements.txt
+venv/
+venv313/
+env/
+.venv/
+
+# Fichiers créés automatiquement par Python
+__pycache__/
+*.pyc
+
+# Secrets (mots de passe, clés d'API) : jamais sur GitHub
+.env
+.streamlit/secrets.toml
